@@ -10,7 +10,7 @@ This component parses LD2451 live data frames and exposes key values as ESPHome 
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Frame parsing     | Parses LD2451 data frames (`F4 F3 F2 F1 ... F8 F7 F6 F5`)                                                                                         |
 | Published data    | target count, vehicle detected, nearest target angle/distance/speed/speed_mph/SNR/direction, plus live `target_1_*` / `target_2_*` / `target_3_*` frame-order slots with `x`, `y`, `angle`, `distance`, `speed`, `speed_mph`, `snr`, and `direction`, plus slot-local rolling `*_min` / `*_max` / `*_avg` summary sensors for `distance`, `speed`, `speed_mph`, and `snr` |
-| Direction mapping | `0x00` => `Approaching`, `0x01` => `Moving away`, idle => `None`                                                                                  |
+| Direction mapping | `0x01` => `Approaching`, `0x00` => `Moving away`, idle => `None`                                                                                  |
 
 ## Installation
 

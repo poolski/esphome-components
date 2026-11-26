@@ -66,7 +66,7 @@ bool select_nearest_qualifying_target(const SensorSettings &cfg, const std::vect
   return has_selected;
 }
 
-const char *direction_label(uint8_t direction_raw) { return direction_raw == 0x00 ? "Approaching" : "Moving away"; }
+const char *direction_label(uint8_t direction_raw) { return direction_raw == 0x01 ? "Approaching" : "Moving away"; }
 
 bool should_publish_idle_reset(bool detection_active, bool idle_published, uint32_t now_ms, uint32_t last_detection_ms,
                                uint8_t no_target_delay_s) {
