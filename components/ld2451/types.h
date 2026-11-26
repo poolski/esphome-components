@@ -29,10 +29,9 @@ struct SensorSettings {
 struct ParsedTarget {
   int angle{0};
   uint8_t distance{0};
-  // 0x00 = Approaching (towards sensor), 0x01 = Moving away.
-  // jbeale monitor and Fiooodooor LD245X library agree on this encoding.
-  // Madproforg's notes flag ambiguity in the official PDF; the
-  // example code and third-party implementations use 0 = towards.
+  // 0x01 = Approaching (towards sensor), 0x00 = Moving away. Protocol V1.03
+  // documents the opposite, but on a radar watching traffic 0x01 matches the
+  // alarm byte and falling distance.
   uint8_t direction{0};
   uint8_t speed{0};
   uint8_t snr{0};

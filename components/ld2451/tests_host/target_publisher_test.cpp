@@ -105,8 +105,8 @@ int main() {
   targets.push_back(near_target);
   assert(!select_nearest_qualifying_target(cfg, targets, selected));
 
-  assert(direction_label(0x00) == std::string("Approaching"));
-  assert(direction_label(0x01) == std::string("Moving away"));
+  assert(direction_label(0x01) == std::string("Approaching"));
+  assert(direction_label(0x00) == std::string("Moving away"));
 
   assert(should_publish_idle_reset(true, false, 4000, 1000, 3));
   assert(!should_publish_idle_reset(true, false, 3999, 1000, 3));
